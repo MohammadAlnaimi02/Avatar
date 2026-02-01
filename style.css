@@ -1,0 +1,143 @@
+/* Base (your styles kept as they are) */
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-image: linear-gradient(to right , #01022d, black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    width: 90%;
+    height: 800px;
+    background-image: linear-gradient(to right , #01022d 30%, rgba(0, 0, 0, 0.184)),
+    url(avatar.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.container:hover {
+    background-image: linear-gradient(to right , #01022d 30%, transparent),
+    url(avatar.webp);
+}
+.container a {
+    color: white;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+}
+.logo {
+    text-transform: uppercase;
+    font-size: 30px;
+    text-decoration: none;
+}
+ul {
+    list-style: none;
+    display: flex;
+    width: 65%;
+    justify-content: space-around;
+}
+ul a {
+    text-decoration: none;
+    font-size: 20px;
+    border-bottom: 3px solid transparent;
+}
+ul a:hover {
+    border-bottom-color: white;
+    padding: 15px;
+}
+.content {
+    width: 50%;
+    margin-top: 60px;
+}
+.content h1 {
+    color: white;
+    font-size: 90px;
+    text-transform: uppercase;
+}
+.content p {
+    color: white;
+    letter-spacing: 1px;
+    font-size: 18px;
+    margin-top: 20px;
+    width: 250px;
+}
+.content button {
+    margin-top: 30px;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 20px;
+    outline: none;
+    border: 3px solid transparent;
+}
+.content button:hover {
+    border-color:white;
+    background-color: transparent;
+    color: white;
+}
+
+/* ✅ Responsive Design */
+
+/* Tablet screens */
+@media (max-width: 1024px) {
+    .container {
+        height: auto;
+        padding: 20px;
+    }
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    ul {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    .content {
+        width: 80%;
+    }
+    .content h1 {
+        font-size: 60px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    body {
+        height: auto;
+    }
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .content {
+        width: 100%;
+        text-align: center;
+        margin-top: 40px;
+    }
+    .content h1 {
+        font-size: 40px;
+    }
+    .content p {
+        width: 100%;
+        font-size: 16px;
+    }
+    .content button {
+        width: 100%;
+        font-size: 18px;
+    }
+}
+ 
